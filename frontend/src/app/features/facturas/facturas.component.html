@@ -1,0 +1,23 @@
+<h1>FACTURAS FUNCIONANDO</h1>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>Número</th>
+      <th>Fecha</th>
+      <th>Total</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let f of facturas">
+      <td>{{ f.numeroFactura }}</td>
+      <td>{{ f.fecha }}</td>
+      <td>{{ f.total }}</td>
+      <td>
+        <button (click)="descargar(f.id)">PDF</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
